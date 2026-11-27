@@ -57,6 +57,10 @@
       {
         "nome": "PlayJoy",
         "url": "https://app.payjoy.com/br/d2c?click_source=payjoysite"
+      },
+      {
+        "nome": "Play Mais",
+        "url": "https://portal.paymais.com.br/inicio"
       }
     ]
   }
